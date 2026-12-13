@@ -1,0 +1,9 @@
+build/
+.DS_Store
+__pycache__/
+*.py[cod]
+.env
+Settings.json
+Download.json
+*.csv
+email-validations.json

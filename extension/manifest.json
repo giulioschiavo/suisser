@@ -1,0 +1,38 @@
+{
+  "manifest_version": 3,
+  "name": "Suisser",
+  "version": "2.2.1",
+  "description": "Open transfer links in Suisser for macOS.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAwjKvGFE0k5Rz4SWR+Hew3xBkVMffHxn5Bke0LcFk1hrvLcTSpJFQ6m6QxKqKeGfLDT11MXm7Zy+YdyYo8pVPlNzfowizW/TKLpuR+hnywcOhaDmluMm3PycsVF8bj0NGyBhVkN7xQLwbkeKAW8IKNpDCPDmHuREOhiaXojttA1BRs+xM91dU7TukGCjFKzRPhAhV3X6ItYXB7bKrKPJHnUya4N8g/+ayE5Bv4Tig+KSr1ip2hBIrDVVeQe/Xo6FzU6AKwgyHevXnNW9ZrqmVgmHQBZg4r7GKfvSZrd3FZiLntlwfyckgHv40n78VVn+7TyjOX5eVtIod/8PEMrImCwIDAQAB",
+  "permissions": [
+    "nativeMessaging",
+    "activeTab"
+  ],
+  "icons": {
+    "128": "icon128.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Download with Suisser",
+    "default_icon": {
+      "128": "icon128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.swisstransfer.com/d/*",
+        "https://www.swisstransfer.com/dl/*",
+        "https://swisstransfer.com/d/*",
+        "https://swisstransfer.com/dl/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": false
+    }
+  ]
+}
