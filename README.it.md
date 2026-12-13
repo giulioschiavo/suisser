@@ -30,11 +30,6 @@ L’upload usa l’adattatore HTTPS incluso nel progetto e non è un wrapper del
 
 ![Storico locale](docs/screenshots/history.png)
 
-### Impostazioni e Informazioni
-
-<img src="docs/screenshots/settings.png" width="580" alt="Impostazioni Suisser">
-
-<img src="docs/screenshots/about.png" width="284" alt="Informazioni Suisser">
 
 ## Requisiti e release
 

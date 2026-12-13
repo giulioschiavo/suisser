@@ -32,11 +32,6 @@ Suisser uses its own HTTPS web adapter for uploads. It is not an upload wrapper 
 
 ![Local history](docs/screenshots/history.png)
 
-### Settings and About
-
-<img src="docs/screenshots/settings.png" width="580" alt="Suisser settings">
-
-<img src="docs/screenshots/about.png" width="284" alt="Suisser About panel">
 
 ## Requirements and release status
 
